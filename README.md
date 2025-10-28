@@ -11,8 +11,8 @@
 - Tools: Python, R, Excel, MATLAB, SPSS, Power BI (learning), SQL (learning)
 
 ## 📂 Featured Projects
-- [Football Transfer Market Analysis](#) _(coming soon)_  
-- [NYC Health Data Exploration](#) _(coming soon)_
+- [Football Transfer Market Analysis](#)  
+- [NYC Health Data Exploration](#) 
 
 ## ⚽ About Me
 Massive football fan and long-time player — captained my local club for over 10 years.  
